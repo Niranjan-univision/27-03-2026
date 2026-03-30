@@ -1,0 +1,1 @@
+savedcmd_/home/user01/Documents/Niranjan/Kernal_Modules/1_Simple_Hello_Kernel_Module/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/user01/Documents/Niranjan/Kernal_Modules/1_Simple_Hello_Kernel_Module/Module.symvers -T /home/user01/Documents/Niranjan/Kernal_Modules/1_Simple_Hello_Kernel_Module/modules.order -i Module.symvers -e 

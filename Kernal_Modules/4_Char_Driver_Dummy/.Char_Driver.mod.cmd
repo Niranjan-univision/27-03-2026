@@ -1,0 +1,1 @@
+savedcmd_/home/user01/Documents/Niranjan/Kernal_Modules/4_Char_Driver_Dummy/Char_Driver.mod := printf '%s\n'   Char_Driver.o | awk '!x[$$0]++ { print("/home/user01/Documents/Niranjan/Kernal_Modules/4_Char_Driver_Dummy/"$$0) }' > /home/user01/Documents/Niranjan/Kernal_Modules/4_Char_Driver_Dummy/Char_Driver.mod
